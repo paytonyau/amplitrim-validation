@@ -140,6 +140,8 @@ The numbers are those of `python validation/organise_data.py --table`, and the s
 | `make_overlap_commands.py` | Writes the commands of the minimum-overlap test (register section 27): two arms, five overlaps, per mock community; fills the table of datasets by command; `--slim` deletes the bulk of every finished run |
 | `collect_overlap_results.py` | Collects the runs of that test into one table, judges predictions P50 to P53 by the rules of the register (printed as P-O1 to P-O4), and writes a fingerprint of every ASV set |
 | `inventory_data.py` | Read-only inventory of the data drive: size, newest file, bulk against results, run folders without a number, scratch folders, runs not yet collected into `results/` |
+| `layout.py` | Writes `docs/DATA_LAYOUT.md` (generated from `docs/DATASET_NAMES.tsv` and the run table) and checks a data drive against the repository: the datasets present, the runs collected or not, the folders it does not know (`--check-local C:\data`) |
+| `repo_map.py` | Writes `docs/REPO_MAP.md`: every file of `validation/`, `tests/` and `site-build/` by group, with each script's own description; tested, so that no new file is left out of the map |
 | `time_amplitrim.py` | Runs a command and records wall time, peak memory (also of the programs it starts) and the machine, one line of `timing.jsonl` per run |
 | `compare_nocap_tsv.py` | Compares two `nocap_check.tsv` tables dataset by dataset (the release check of two versions of the package) |
 

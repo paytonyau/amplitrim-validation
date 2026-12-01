@@ -33,6 +33,8 @@ The folders are listed in the order to read them: the answer first, then the rec
 | `validation/` | The scripts that produced every number; `validation/README.md` begins with an index of every script, by role and in the order of the nights, then the step-by-step protocol |
 | `amplitrim/` | The development build that was tested (not the released package; see below) |
 | `tests/` | The package's tests and the tests of the validation scripts |
+| `docs/REPO_MAP.md` | Every file of `validation/`, `tests/` and `site-build/`, grouped by what it is for, with each script's own description (generated and tested, so it cannot go stale) |
+| `docs/DATA_LAYOUT.md` | Where each dataset and run is on the data drive and how the drive and this repository are linked (generated); check your drive against the repository with `python validation/layout.py --check-local C:\data` |
 | `site-build/` | The builders of the software's home page, of the how-it-works page and of this results site, so they can be regenerated when the README, the code or the findings change |
 | `paper/` | The draft of the JOSS paper, with its tests (`tests/test_paper.py`) and a workflow that builds the PDF. It moves to the software repository for submission |
 | `environment.yml`, `pyproject.toml`, `.github/workflows/` | The conda environment, the packaging of the development build, and the workflow that builds the draft PDF of the paper |
